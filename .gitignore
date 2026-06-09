@@ -1,0 +1,7 @@
+# Hermes Agent internal state
+.archive/
+.curator_backups/
+.curator_state
+.bundled_manifest
+.usage.json
+.usage.json.lock
